@@ -1,5 +1,11 @@
 import React, { memo } from 'react';
 
+const SOCIAL_LINKS = {
+  GITHUB: 'https://github.com/stacks-network',
+};
+
+const APP_VERSION = '1.0.0';
+
 /**
  * Standard application footer component.
  * Displays copyright information, version number, and social media links.
@@ -9,7 +15,6 @@ import React, { memo } from 'react';
  * @returns {JSX.Element} The rendered footer
  */
 const Footer = memo(function Footer() {
-  const version = '1.0.0';
   const currentYear = new Date().getFullYear();
 
   return (
@@ -24,7 +29,7 @@ const Footer = memo(function Footer() {
             on Stacks
           </small>
           <span className="app-version" title="Current Interface Version">
-            v{version}
+            v{APP_VERSION}
           </span>
         </section>
 
@@ -32,7 +37,7 @@ const Footer = memo(function Footer() {
           <ul className="social-links-list">
             <li>
               <a
-                href="https://twitter.com/stacks"
+                href={SOCIAL_LINKS.TWITTER}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="social-link"
@@ -44,7 +49,7 @@ const Footer = memo(function Footer() {
             </li>
             <li>
               <a
-                href="https://discord.gg/stacks"
+                href={SOCIAL_LINKS.DISCORD}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="social-link"
@@ -56,7 +61,7 @@ const Footer = memo(function Footer() {
             </li>
             <li>
               <a
-                href="https://github.com/stacks-network"
+                href={SOCIAL_LINKS.GITHUB}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="social-link"
